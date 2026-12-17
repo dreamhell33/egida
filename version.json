@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 5,
-  "versionName": "1.4",
+  "version": 6,
+  "versionName": "1.5",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.4/Egida-1.4.apk",
-  "nota": "Nivel institucional: nueva pantalla «Proyecto Égida» (propósito, beneficiarios, marco legal y fuentes), accesibilidad (tamaño de letra y alto contraste) y campo DBA/estándar del MEN en los planeadores, que ahora sale en el PDF. Incluye «Valor institucional», «Fuentes y marco legal» y «Más de DREAMHELL».",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.5/Egida-1.5.apk",
+  "nota": "DBA del Ministerio de Educación precargados: nuevo «DBA del MEN» con los Derechos Básicos de Aprendizaje oficiales (V.2) de Matemáticas y Lenguaje, grados 1° a 11° (207 DBA), por área y grado y con copiar al planeador. Incluye la pantalla «Proyecto Égida», accesibilidad y el campo DBA en planeadores.",
   "minAndroid": "8.0"
 }

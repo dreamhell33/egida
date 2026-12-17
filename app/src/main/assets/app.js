@@ -133,6 +133,7 @@ function vConfig(){
     ['💾','Copia de seguridad','go(\'backup\')'],
     ['🎓','Guía de la app','go(\'tour\')'],
     ['🧩','Accesibilidad','go(\'acces\')'],
+    ['📘','DBA del MEN','go(\'dba\')'],
     ['🏛️','Proyecto Égida','go(\'proyEgida\')'],
     ['ℹ️','Acerca de','go(\'acerca\')']
   ]);
@@ -162,6 +163,33 @@ function vProyectoEgida(){
   return shell('Proyecto Égida','Para presentación institucional', body, true);
 }
 function imprimirProyecto(){ try{ if(NB.printView){ NB.printView(); return; } }catch(e){} try{ window.print&&window.print(); }catch(e){} }
+function loadDBA(){ if(window._dba) return window._dba; try{ window._dba=JSON.parse(NB.asset('dba.json')); }catch(e){ window._dba={areas:[],fuente:''}; } return window._dba; }
+function vDBA(){
+  var d=loadDBA(); var sel=window._dbaSel||(window._dbaSel={area:null,grado:null});
+  var body='<div class="note">📘 <b>Derechos Básicos de Aprendizaje (DBA)</b> del Ministerio de Educación Nacional. Consúltalos por área y grado y cópialos a tu planeador.</div>';
+  if(sel.area===null){
+    body+=d.areas.map(function(a,i){ var n=Object.keys(a.grados).reduce(function(s,g){return s+a.grados[g].length;},0); return '<div class="card tap" onclick="dbaArea('+i+')"><div class="row"><div class="ico">📐</div><div class="gro"><b>'+esc(a.area)+'</b><small>'+n+' DBA · grados 1° a 11°</small></div><span class="chev">›</span></div></div>'; }).join('');
+    if(!d.areas.length) body+='<p class="muted">No se pudo cargar el contenido de DBA.</p>';
+    body+='<p class="muted" style="font-size:.8rem">'+esc(d.fuente||'')+'</p>';
+    return shell('DBA del MEN','Alineación curricular', body, true);
+  }
+  var a=d.areas[sel.area];
+  if(sel.grado===null){
+    body+='<button class="btn line" onclick="dbaArea(null)">‹ Áreas</button>';
+    var gs=Object.keys(a.grados).map(Number).sort(function(x,y){return x-y;});
+    body+='<div class="card"><b>'+esc(a.area)+'</b><br><small class="muted">Elige el grado</small></div>';
+    body+='<div>'+gs.map(function(g){ return '<button class="btn sec" style="width:auto;display:inline-block;margin:4px 6px 0 0" onclick="dbaGrado('+g+')">'+g+'°</button>'; }).join('')+'</div>';
+    return shell('DBA del MEN', a.area, body, true);
+  }
+  var list=a.grados[sel.grado]||[];
+  body+='<button class="btn line" onclick="dbaGrado(null)">‹ Grados</button>';
+  body+='<div class="card"><b>'+esc(a.area)+' · '+sel.grado+'°</b><br><small class="muted">'+list.length+' DBA</small></div>';
+  body+=list.map(function(x){ return '<div class="card"><b>DBA '+x.n+'</b><p class="muted" style="margin:4px 0 8px">'+esc(x.txt)+'</p><button class="btn sec" style="width:auto;padding:8px 12px;margin:0" onclick="dbaCopy('+sel.area+','+sel.grado+','+x.n+')">📋 Copiar</button></div>'; }).join('');
+  return shell('DBA del MEN', a.area+' · '+sel.grado+'°', body, true);
+}
+function dbaArea(i){ window._dbaSel={area:i,grado:null}; render(); }
+function dbaGrado(g){ if(!window._dbaSel) window._dbaSel={area:null,grado:null}; window._dbaSel.grado=g; render(); }
+function dbaCopy(ai,g,n){ var a=loadDBA().areas[ai]; if(!a) return; var it=(a.grados[g]||[]).find(function(x){return x.n===n;}); if(!it) return; var txt='DBA '+n+' · '+a.area+' '+g+'°: '+it.txt; try{ if(NB.copy){ NB.copy(txt); alert('DBA copiado. Pégalo en el planeador.'); return; } }catch(e){} try{ if(NB.share){ NB.share(txt); return; } }catch(e){} alert(txt); }
 function vBackup(){
   var body='<div class="note">💾 Guarda una copia de seguridad <b>cifrada</b> de toda tu información (clases, notas, planeadores, horario, evidencias…). Al crearla, el teléfono te deja guardarla en <b>Google Drive</b> u otra carpeta. La proteges con una contraseña que solo tú conoces.</div>';
   body+='<div class="card"><label>Contraseña de la copia (mín. 6)</label><input id="bk_pw" type="password" placeholder="••••••"><button class="btn" onclick="bkExport()">💾 Crear copia y guardar</button><small class="muted">Al guardar, elige <b>Google Drive</b> para tenerla a salvo.</small></div>';
@@ -386,7 +414,7 @@ function vMas(){
 }
 function vAcercaDe(){
   var body='';
-  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.4</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
+  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.5</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
   body+='<button class="btn line" onclick="go(\'bienvenida\')">✏️ Editar mis datos</button>';
   body+='<div class="card"><h3 style="margin:0 0 6px">📱 ¿Qué es?</h3><p class="muted" style="margin:0">Reúne en un solo lugar lo que un profesor usa cada día: horario, planeadores, evidencias, mensajes a acudientes, documentos del MEN y un <b>Asistente PIAR</b> para la inclusión. Funciona sin conexión; solo necesita internet para actualizarse.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">💜 ¿Por qué nace?</h3><p class="muted" style="margin:0">Égida nace del respeto por la labor docente. Enseñar bien exige tiempo, y gran parte de ese tiempo se va en organizar, documentar y buscar recursos. Égida reúne todo eso en una herramienta clara y ordenada, pensada desde la realidad del aula colombiana, para que el profesor dedique su energía a lo que de verdad transforma: acompañar a sus estudiantes.</p></div>';
@@ -404,7 +432,7 @@ function vAcercaDe(){
     '<p class="muted" style="margin:0 0 6px">💻 <b>Computadores al día</b> — mantenimiento y puesta a punto.</p>'+
     '<p class="muted" style="margin:0 0 10px">🧩 <b>Software a tu medida</b> — lo construimos para lo que necesitas.</p>'+
     '<p class="muted" style="margin:0"><b>WhatsApp:</b> ＠isaak_182</p></div>';
-  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.4</p>';
+  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.5</p>';
   return shell('Acerca de','', body, true);
 }
 function toggleTheme(){ S.tema = S.tema==='noche'?'dia':'noche'; save(); applyTheme(); render(); }
@@ -452,7 +480,7 @@ function vPlanDet(){
   var i=cur().arg, p=(S.planeadores||[])[i]; if(!p) return resetTo('mas');
   var body='<div class="card"><b>'+esc(p.titulo)+'</b><br><small class="muted">'+esc(p.materia||'')+(p.grado?' · '+esc(p.grado):'')+'</small></div>';
   body+='<button class="btn line" onclick="pdfPlan('+i+')">🖨️ Imprimir / Guardar PDF</button>';
-  body+='<div class="card"><label>📎 DBA / estándar (MEN)</label><textarea id="pl_dba_'+i+'" rows="2" placeholder="DBA o estándar que trabaja este planeador">'+esc(p.dba||'')+'</textarea><button class="btn sec" style="margin-top:6px" onclick="savePlanDba('+i+')">Guardar DBA</button></div>';
+  body+='<div class="card"><label>📎 DBA / estándar (MEN)</label><textarea id="pl_dba_'+i+'" rows="2" placeholder="DBA o estándar que trabaja este planeador">'+esc(p.dba||'')+'</textarea><button class="btn sec" style="margin-top:6px" onclick="savePlanDba('+i+')">Guardar DBA</button><button class="btn line" style="margin-top:6px" onclick="go(\'dba\')">📘 Ver DBA del MEN</button></div>';
   if(p.guia) body+='<button class="btn sec" onclick="openPlanGuia('+i+')">📖 Guía didáctica</button>';
   (p.secciones||[]).forEach(function(s,si){ body+='<button class="btn sec" onclick="openPlanSec('+i+','+si+')">'+esc((s.ic?s.ic+' ':'📄 ')+(s.t||'Sección'))+'</button>'; });
   body+='<h3>Temas</h3>';
@@ -1522,7 +1550,7 @@ window.egidaAppUpd=function(json){
 function appUpdCheck(){ try{ if(NB.appUpd) NB.appUpd(); }catch(e){} }
 
 var VIEWS={ inicio:vInicio, bienvenida:vBienvenida, pend:vPendientes, observador:vObservador, obsNew:vObsNew, efem:vEfem, piar:vPiar, piarCat:vPiarCat, piarDoc:vPiarDoc, horario:vHorario, horarioNew:vHorarioNew, mas:vMas, planeadores:vPlaneadores, planNew:vPlanNew, planDet:vPlanDet, evidencias:vEvidencias, evFolder:vEvFolder, acudientes:vAcudientes, acuNew:vAcuNew, acuSend:vAcuSend, acuReg:vAcuReg, biblioteca:vBiblioteca, libGroup:vLibGroup, notas:vNotas, modulos:vModulos, progreso:vProgreso, calendario:vCalendario, calNew:vCalNew, docs:vDocs, clases:vClases, grupoNew:vGrupoNew, grupo:vGrupo, gnotas:vGNotas, gasist:vGAsist, stats:vStats, demo:vDemo, admin:vAdmin, tour:vTour, pres:vPres, fondo:vFondo, backup:vBackup, actualizar:vActualizar,
-  reuniones:vReuniones, reuNew:vReunionNew, reuDet:vReunion, proyectos:vProyectos, proyNew:vProyectoNew, proyDet:vProyecto, modDet:vModDet, licencia:vLicencia, acerca:vAcercaDe, guia:vGuia, guiaProf:vGuiaProf, actividades:vActividades, didacticas:vDidacticas, carpeta:vCarpeta, config:vConfig, accedit:vAccedit, acces:vAccesibilidad, proyEgida:vProyectoEgida };
+  reuniones:vReuniones, reuNew:vReunionNew, reuDet:vReunion, proyectos:vProyectos, proyNew:vProyectoNew, proyDet:vProyecto, modDet:vModDet, licencia:vLicencia, acerca:vAcercaDe, guia:vGuia, guiaProf:vGuiaProf, actividades:vActividades, didacticas:vDidacticas, carpeta:vCarpeta, config:vConfig, accedit:vAccedit, acces:vAccesibilidad, proyEgida:vProyectoEgida, dba:vDBA };
 function render(){
   var v=cur().v, fn=VIEWS[v]||vInicio;
   document.getElementById('app').innerHTML = fn();
