@@ -1,0 +1,714 @@
+[
+ {
+  "pkg": "PRIM-1",
+  "grado": "1",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-1.egz"
+ },
+ {
+  "pkg": "PRIM-2",
+  "grado": "2",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-2.egz"
+ },
+ {
+  "pkg": "PRIM-3",
+  "grado": "3",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-3.egz"
+ },
+ {
+  "pkg": "PRIM-4",
+  "grado": "4",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-4.egz"
+ },
+ {
+  "pkg": "PRIM-5",
+  "grado": "5",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-5.egz"
+ },
+ {
+  "pkg": "PRIM-t",
+  "grado": "t",
+  "materia": "*",
+  "nivel": "primaria",
+  "ver": "1.0.0",
+  "url": "paquetes/PRIM-t.egz"
+ },
+ {
+  "pkg": "AR-10",
+  "grado": "10",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-10.egz"
+ },
+ {
+  "pkg": "AR-11",
+  "grado": "11",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-11.egz"
+ },
+ {
+  "pkg": "AR-6",
+  "grado": "6",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-6.egz"
+ },
+ {
+  "pkg": "AR-7",
+  "grado": "7",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-7.egz"
+ },
+ {
+  "pkg": "AR-8",
+  "grado": "8",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-8.egz"
+ },
+ {
+  "pkg": "AR-9",
+  "grado": "9",
+  "materia": "Educación Artística",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/AR-9.egz"
+ },
+ {
+  "pkg": "CN-10",
+  "grado": "10",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-10.egz"
+ },
+ {
+  "pkg": "CN-11",
+  "grado": "11",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-11.egz"
+ },
+ {
+  "pkg": "CN-6",
+  "grado": "6",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-6.egz"
+ },
+ {
+  "pkg": "CN-7",
+  "grado": "7",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-7.egz"
+ },
+ {
+  "pkg": "CN-8",
+  "grado": "8",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-8.egz"
+ },
+ {
+  "pkg": "CN-9",
+  "grado": "9",
+  "materia": "Ciencias Naturales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CN-9.egz"
+ },
+ {
+  "pkg": "CP-10",
+  "grado": "10",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-10.egz"
+ },
+ {
+  "pkg": "CP-11",
+  "grado": "11",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-11.egz"
+ },
+ {
+  "pkg": "CP-6",
+  "grado": "6",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-6.egz"
+ },
+ {
+  "pkg": "CP-7",
+  "grado": "7",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-7.egz"
+ },
+ {
+  "pkg": "CP-8",
+  "grado": "8",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-8.egz"
+ },
+ {
+  "pkg": "CP-9",
+  "grado": "9",
+  "materia": "Cátedra de la Paz",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CP-9.egz"
+ },
+ {
+  "pkg": "CS-10",
+  "grado": "10",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-10.egz"
+ },
+ {
+  "pkg": "CS-11",
+  "grado": "11",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-11.egz"
+ },
+ {
+  "pkg": "CS-6",
+  "grado": "6",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-6.egz"
+ },
+ {
+  "pkg": "CS-7",
+  "grado": "7",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-7.egz"
+ },
+ {
+  "pkg": "CS-8",
+  "grado": "8",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-8.egz"
+ },
+ {
+  "pkg": "CS-9",
+  "grado": "9",
+  "materia": "Ciencias Sociales",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/CS-9.egz"
+ },
+ {
+  "pkg": "EF-10",
+  "grado": "10",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-10.egz"
+ },
+ {
+  "pkg": "EF-11",
+  "grado": "11",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-11.egz"
+ },
+ {
+  "pkg": "EF-6",
+  "grado": "6",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-6.egz"
+ },
+ {
+  "pkg": "EF-7",
+  "grado": "7",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-7.egz"
+ },
+ {
+  "pkg": "EF-8",
+  "grado": "8",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-8.egz"
+ },
+ {
+  "pkg": "EF-9",
+  "grado": "9",
+  "materia": "Educación Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EF-9.egz"
+ },
+ {
+  "pkg": "EP-10",
+  "grado": "10",
+  "materia": "Ciencias Económicas y Políticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EP-10.egz"
+ },
+ {
+  "pkg": "EP-11",
+  "grado": "11",
+  "materia": "Ciencias Económicas y Políticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/EP-11.egz"
+ },
+ {
+  "pkg": "ET-10",
+  "grado": "10",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-10.egz"
+ },
+ {
+  "pkg": "ET-11",
+  "grado": "11",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-11.egz"
+ },
+ {
+  "pkg": "ET-6",
+  "grado": "6",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-6.egz"
+ },
+ {
+  "pkg": "ET-7",
+  "grado": "7",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-7.egz"
+ },
+ {
+  "pkg": "ET-8",
+  "grado": "8",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-8.egz"
+ },
+ {
+  "pkg": "ET-9",
+  "grado": "9",
+  "materia": "Ética y Valores",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ET-9.egz"
+ },
+ {
+  "pkg": "FI-10",
+  "grado": "10",
+  "materia": "Filosofía",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/FI-10.egz"
+ },
+ {
+  "pkg": "FI-11",
+  "grado": "11",
+  "materia": "Filosofía",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/FI-11.egz"
+ },
+ {
+  "pkg": "FS-10",
+  "grado": "10",
+  "materia": "Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/FS-10.egz"
+ },
+ {
+  "pkg": "FS-11",
+  "grado": "11",
+  "materia": "Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/FS-11.egz"
+ },
+ {
+  "pkg": "FS-9",
+  "grado": "9",
+  "materia": "Física",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/FS-9.egz"
+ },
+ {
+  "pkg": "ICFES-11",
+  "grado": "11",
+  "materia": "Preparación Saber 11",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/ICFES-11.egz"
+ },
+ {
+  "pkg": "IN-10",
+  "grado": "10",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-10.egz"
+ },
+ {
+  "pkg": "IN-11",
+  "grado": "11",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-11.egz"
+ },
+ {
+  "pkg": "IN-6",
+  "grado": "6",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-6.egz"
+ },
+ {
+  "pkg": "IN-7",
+  "grado": "7",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-7.egz"
+ },
+ {
+  "pkg": "IN-8",
+  "grado": "8",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-8.egz"
+ },
+ {
+  "pkg": "IN-9",
+  "grado": "9",
+  "materia": "Inglés",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/IN-9.egz"
+ },
+ {
+  "pkg": "LC-10",
+  "grado": "10",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-10.egz"
+ },
+ {
+  "pkg": "LC-11",
+  "grado": "11",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-11.egz"
+ },
+ {
+  "pkg": "LC-6",
+  "grado": "6",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-6.egz"
+ },
+ {
+  "pkg": "LC-7",
+  "grado": "7",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-7.egz"
+ },
+ {
+  "pkg": "LC-8",
+  "grado": "8",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-8.egz"
+ },
+ {
+  "pkg": "LC-9",
+  "grado": "9",
+  "materia": "Lengua Castellana",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/LC-9.egz"
+ },
+ {
+  "pkg": "MA-10",
+  "grado": "10",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-10.egz"
+ },
+ {
+  "pkg": "MA-11",
+  "grado": "11",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-11.egz"
+ },
+ {
+  "pkg": "MA-6",
+  "grado": "6",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-6.egz"
+ },
+ {
+  "pkg": "MA-7",
+  "grado": "7",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-7.egz"
+ },
+ {
+  "pkg": "MA-8",
+  "grado": "8",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-8.egz"
+ },
+ {
+  "pkg": "MA-9",
+  "grado": "9",
+  "materia": "Matemáticas",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/MA-9.egz"
+ },
+ {
+  "pkg": "QU-10",
+  "grado": "10",
+  "materia": "Química",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/QU-10.egz"
+ },
+ {
+  "pkg": "QU-11",
+  "grado": "11",
+  "materia": "Química",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/QU-11.egz"
+ },
+ {
+  "pkg": "QU-9",
+  "grado": "9",
+  "materia": "Química",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/QU-9.egz"
+ },
+ {
+  "pkg": "RE-10",
+  "grado": "10",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-10.egz"
+ },
+ {
+  "pkg": "RE-11",
+  "grado": "11",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-11.egz"
+ },
+ {
+  "pkg": "RE-6",
+  "grado": "6",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-6.egz"
+ },
+ {
+  "pkg": "RE-7",
+  "grado": "7",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-7.egz"
+ },
+ {
+  "pkg": "RE-8",
+  "grado": "8",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-8.egz"
+ },
+ {
+  "pkg": "RE-9",
+  "grado": "9",
+  "materia": "Educación Religiosa",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/RE-9.egz"
+ },
+ {
+  "pkg": "SE-10",
+  "grado": "10",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-10.egz"
+ },
+ {
+  "pkg": "SE-11",
+  "grado": "11",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-11.egz"
+ },
+ {
+  "pkg": "SE-6",
+  "grado": "6",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-6.egz"
+ },
+ {
+  "pkg": "SE-7",
+  "grado": "7",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-7.egz"
+ },
+ {
+  "pkg": "SE-8",
+  "grado": "8",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-8.egz"
+ },
+ {
+  "pkg": "SE-9",
+  "grado": "9",
+  "materia": "Educación Socioemocional",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/SE-9.egz"
+ },
+ {
+  "pkg": "TE-10",
+  "grado": "10",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-10.egz"
+ },
+ {
+  "pkg": "TE-11",
+  "grado": "11",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-11.egz"
+ },
+ {
+  "pkg": "TE-6",
+  "grado": "6",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-6.egz"
+ },
+ {
+  "pkg": "TE-7",
+  "grado": "7",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-7.egz"
+ },
+ {
+  "pkg": "TE-8",
+  "grado": "8",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-8.egz"
+ },
+ {
+  "pkg": "TE-9",
+  "grado": "9",
+  "materia": "Tecnología e Informática",
+  "nivel": "bachillerato",
+  "ver": "1.0.0",
+  "url": "paquetes/TE-9.egz"
+ }
+]

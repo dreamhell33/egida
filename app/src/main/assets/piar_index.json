@@ -1,0 +1,690 @@
+[
+ {
+  "id": "01_NORMATIVA_COLOMBIA",
+  "name": "Normativa de Colombia",
+  "items": [
+   {
+    "t": "Decreto 1421 2017 PIAR",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Decreto_1421_2017_PIAR.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1098 2006 Infancia",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1098_2006_Infancia.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1346 2009 Convencion",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1346_2009_Convencion.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1581 2012 Datos",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1581_2012_Datos.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1618 2013 Derechos discapacidad",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1618_2013_Derechos_discapacidad.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1620 2013 Convivencia",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1620_2013_Convivencia.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 1996 2019 Capacidad legal",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_1996_2019_Capacidad_legal.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 2216 2022 Aprendizaje",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_2216_2022_Aprendizaje.md",
+    "pdf": null
+   },
+   {
+    "t": "Ley 2460 2025 Salud mental",
+    "p": "piar/01_NORMATIVA_COLOMBIA/Ley_2460_2025_Salud_mental.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "02_BASES_DUA_Y_DERECHOS",
+  "name": "Bases: DUA y derechos",
+  "items": [
+   {
+    "t": "Ajustes sin esperar etiqueta",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/Ajustes_sin_esperar_etiqueta.md",
+    "pdf": null
+   },
+   {
+    "t": "DUA 3 0 y opciones",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/DUA_3_0_y_opciones.md",
+    "pdf": null
+   },
+   {
+    "t": "Enfoque de derechos y autonomia",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/Enfoque_de_derechos_y_autonomia.md",
+    "pdf": null
+   },
+   {
+    "t": "Lenguaje inclusivo",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/Lenguaje_inclusivo.md",
+    "pdf": null
+   },
+   {
+    "t": "PIAR no es diagnostico",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/PIAR_no_es_diagnostico.md",
+    "pdf": null
+   },
+   {
+    "t": "Privacidad infancia y discapacidad",
+    "p": "piar/02_BASES_DUA_Y_DERECHOS/Privacidad_infancia_y_discapacidad.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "03_PERFILES_Y_NECESIDADES",
+  "name": "Por condición o dificultad",
+  "items": [
+   {
+    "t": "Acoso escolar",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Acoso_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Ansiedad escolar",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Ansiedad_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Ausentismo escolar",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Ausentismo_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Condiciones cronicas",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Condiciones_cronicas.md",
+    "pdf": null
+   },
+   {
+    "t": "Depresion en menores",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Depresion_en_menores.md",
+    "pdf": null
+   },
+   {
+    "t": "Dificultades coordinacion",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Dificultades_coordinacion.md",
+    "pdf": null
+   },
+   {
+    "t": "Dificultades funciones ejecutivas",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Dificultades_funciones_ejecutivas.md",
+    "pdf": null
+   },
+   {
+    "t": "Dificultades sensoriales",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Dificultades_sensoriales.md",
+    "pdf": null
+   },
+   {
+    "t": "Discalculia",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discalculia.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad auditiva",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_auditiva.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad en adultos",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_en_adultos.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad intelectual",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_intelectual.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad multiple",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_multiple.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad psicosocial",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_psicosocial.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad visual",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_visual.md",
+    "pdf": null
+   },
+   {
+    "t": "Duelo y cambios",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Duelo_y_cambios.md",
+    "pdf": null
+   },
+   {
+    "t": "Epilepsia",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Epilepsia.md",
+    "pdf": null
+   },
+   {
+    "t": "Lengua y cultura",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Lengua_y_cultura.md",
+    "pdf": null
+   },
+   {
+    "t": "Regulacion emocional",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Regulacion_emocional.md",
+    "pdf": null
+   },
+   {
+    "t": "Sordoceguera",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Sordoceguera.md",
+    "pdf": null
+   },
+   {
+    "t": "TDAH",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/TDAH.md",
+    "pdf": null
+   },
+   {
+    "t": "Tics Tourette",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Tics_Tourette.md",
+    "pdf": null
+   },
+   {
+    "t": "Trauma y violencia",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Trauma_y_violencia.md",
+    "pdf": null
+   },
+   {
+    "t": "Autismo (TEA)",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/TEA_Autismo.md",
+    "pdf": null
+   },
+   {
+    "t": "Dislexia (dificultad de lectura)",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Dislexia.md",
+    "pdf": null
+   },
+   {
+    "t": "Disgrafía (dificultad de escritura)",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Disgrafia.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad física o motora",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Discapacidad_fisica_motora.md",
+    "pdf": null
+   },
+   {
+    "t": "Trastornos del lenguaje y la comunicación",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Trastornos_del_lenguaje.md",
+    "pdf": null
+   },
+   {
+    "t": "Capacidades y talentos excepcionales",
+    "p": "piar/03_PERFILES_Y_NECESIDADES/Capacidades_talentos_excepcionales.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "04_PIAR_DUA_PLANTILLAS",
+  "name": "Plantillas PIAR y DUA",
+  "items": [
+   {
+    "t": "Acta equipo apoyos",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Acta_equipo_apoyos.md",
+    "pdf": null
+   },
+   {
+    "t": "Barreras y ajustes",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Barreras_y_ajustes.md",
+    "pdf": null
+   },
+   {
+    "t": "Comunicacion docente familia",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Comunicacion_docente_familia.md",
+    "pdf": null
+   },
+   {
+    "t": "Consentimiento intercambio informacion",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Consentimiento_intercambio_informacion.md",
+    "pdf": null
+   },
+   {
+    "t": "DUA Clase accesible",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/DUA_Clase_accesible.md",
+    "pdf": null
+   },
+   {
+    "t": "Entrevista a la familia",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Entrevista_a_la_familia.md",
+    "pdf": null
+   },
+   {
+    "t": "Mapa de accesibilidad",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Mapa_de_accesibilidad.md",
+    "pdf": null
+   },
+   {
+    "t": "Perfil de fortalezas",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Perfil_de_fortalezas.md",
+    "pdf": null
+   },
+   {
+    "t": "PIAR Modelo de apoyo",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/PIAR_Modelo_de_apoyo.md",
+    "pdf": null
+   },
+   {
+    "t": "Plan de apoyo emocional",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Plan_de_apoyo_emocional.md",
+    "pdf": null
+   },
+   {
+    "t": "Plan transicion escolar",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Plan_transicion_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Remision interdisciplinaria",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Remision_interdisciplinaria.md",
+    "pdf": null
+   },
+   {
+    "t": "Seguimiento PIAR trimestral",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Seguimiento_PIAR_trimestral.md",
+    "pdf": null
+   },
+   {
+    "t": "Voz y decision estudiante",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/Voz_y_decision_estudiante.md",
+    "pdf": null
+   },
+   {
+    "t": "Observación: guía general para el PIAR",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/OBSERVACION_Guia_general.md",
+    "pdf": null
+   },
+   {
+    "t": "Observación: registro diario/semanal (con ejemplo)",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/OBSERVACION_Registro_diario.md",
+    "pdf": null
+   },
+   {
+    "t": "Observación: A-B-C de conducta (con ejemplo)",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/OBSERVACION_ABC_conducta.md",
+    "pdf": null
+   },
+   {
+    "t": "Observación: qué mirar área por área",
+    "p": "piar/04_PIAR_DUA_PLANTILLAS/OBSERVACION_Por_areas.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "05_RUTAS_ESCOLARES_Y_PROTECCION",
+  "name": "Rutas de protección",
+  "items": [
+   {
+    "t": "Acoso violencia escolar",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Acoso_violencia_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Ausentismo y barreras",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Ausentismo_y_barreras.md",
+    "pdf": null
+   },
+   {
+    "t": "Crisis de salud",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Crisis_de_salud.md",
+    "pdf": null
+   },
+   {
+    "t": "Disputa PIAR",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Disputa_PIAR.md",
+    "pdf": null
+   },
+   {
+    "t": "Maltrato negligencia",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Maltrato_negligencia.md",
+    "pdf": null
+   },
+   {
+    "t": "Negacion de ajustes",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Negacion_de_ajustes.md",
+    "pdf": null
+   },
+   {
+    "t": "Riesgo suicida en menores",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Riesgo_suicida_en_menores.md",
+    "pdf": null
+   },
+   {
+    "t": "Sobrecarga sensorial",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Sobrecarga_sensorial.md",
+    "pdf": null
+   },
+   {
+    "t": "Transicion escolar",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Transicion_escolar.md",
+    "pdf": null
+   },
+   {
+    "t": "Violencia sexual en menores",
+    "p": "piar/05_RUTAS_ESCOLARES_Y_PROTECCION/RUTA_Violencia_sexual_en_menores.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "06_ACTIVIDADES_Y_FICHAS",
+  "name": "Actividades y fichas",
+  "items": [
+   {
+    "t": "Agenda visual del dia",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Agenda_visual_del_dia.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Agenda_visual_del_dia.pdf"
+   },
+   {
+    "t": "Checklist clase inclusiva",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Checklist_clase_inclusiva.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Checklist_clase_inclusiva.pdf"
+   },
+   {
+    "t": "Checklist tarea clara",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Checklist_tarea_clara.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Checklist_tarea_clara.pdf"
+   },
+   {
+    "t": "Descanso cuidado",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Descanso_cuidado.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Descanso_cuidado.pdf"
+   },
+   {
+    "t": "Dibujar una solucion",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Dibujar_una_solucion.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Dibujar_una_solucion.pdf"
+   },
+   {
+    "t": "Historias con elecciones",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Historias_con_elecciones.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Historias_con_elecciones.pdf"
+   },
+   {
+    "t": "Instrucciones que entiendo",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Instrucciones_que_entiendo.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Instrucciones_que_entiendo.pdf"
+   },
+   {
+    "t": "Mi forma de comunicar",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_forma_de_comunicar.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_forma_de_comunicar.pdf"
+   },
+   {
+    "t": "Mi mapa de apoyos",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_mapa_de_apoyos.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_mapa_de_apoyos.pdf"
+   },
+   {
+    "t": "Mi plan de cambio",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_plan_de_cambio.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_plan_de_cambio.pdf"
+   },
+   {
+    "t": "Mi ritmo de trabajo",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_ritmo_de_trabajo.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_ritmo_de_trabajo.pdf"
+   },
+   {
+    "t": "Mi ruta segura",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_ruta_segura.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mi_ruta_segura.pdf"
+   },
+   {
+    "t": "Mis derechos en el aula",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_derechos_en_el_aula.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_derechos_en_el_aula.pdf"
+   },
+   {
+    "t": "Mis emociones en contexto",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_emociones_en_contexto.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_emociones_en_contexto.pdf"
+   },
+   {
+    "t": "Mis intereses",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_intereses.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Mis_intereses.pdf"
+   },
+   {
+    "t": "Opciones para responder",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Opciones_para_responder.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Opciones_para_responder.pdf"
+   },
+   {
+    "t": "Pedir una pausa",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Pedir_una_pausa.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Pedir_una_pausa.pdf"
+   },
+   {
+    "t": "Plan de inicio semana",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Plan_de_inicio_semana.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Plan_de_inicio_semana.pdf"
+   },
+   {
+    "t": "Primero luego",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Primero_luego.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Primero_luego.pdf"
+   },
+   {
+    "t": "Puente casa escuela",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Puente_casa_escuela.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Puente_casa_escuela.pdf"
+   },
+   {
+    "t": "Rincon de sensaciones",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Rincon_de_sensaciones.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Rincon_de_sensaciones.pdf"
+   },
+   {
+    "t": "Semaforo necesidades",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Semaforo_necesidades.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Semaforo_necesidades.pdf"
+   },
+   {
+    "t": "Tarea de lectura multimodal",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Tarea_de_lectura_multimodal.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Tarea_de_lectura_multimodal.pdf"
+   },
+   {
+    "t": "Turnos consentidos",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Turnos_consentidos.md",
+    "pdf": "piar/06_ACTIVIDADES_Y_FICHAS/ACTIVIDAD_Turnos_consentidos.pdf"
+   },
+   {
+    "t": "Estrategias DUA: TDAH",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_TDAH.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Autismo (TEA)",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_TEA_Autismo.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Dislexia",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Dislexia.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Discalculia",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Discalculia.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Disgrafía",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Disgrafia.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Discapacidad intelectual",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Discapacidad_intelectual.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Discapacidad auditiva",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Discapacidad_auditiva.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Discapacidad visual",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Discapacidad_visual.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Discapacidad física o motora",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Discapacidad_fisica_motora.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Trastornos del lenguaje",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Trastornos_del_lenguaje.md",
+    "pdf": null
+   },
+   {
+    "t": "Estrategias DUA: Capacidades y talentos excepcionales",
+    "p": "piar/06_ACTIVIDADES_Y_FICHAS/ESTRATEGIAS_Capacidades_talentos_excepcionales.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "07_AGENTES_Y_BUSQUEDA",
+  "name": "Guías de uso",
+  "items": [
+   {
+    "t": "AGENTES INCLUSION",
+    "p": "piar/07_AGENTES_Y_BUSQUEDA/GUIA_AGENTES_INCLUSION.md",
+    "pdf": null
+   },
+   {
+    "t": "COMO ENCONTRAR RECURSOS",
+    "p": "piar/07_AGENTES_Y_BUSQUEDA/COMO_ENCONTRAR_RECURSOS.md",
+    "pdf": null
+   }
+  ]
+ },
+ {
+  "id": "08_BANCO_DE_HERRAMIENTAS",
+  "name": "Banco de herramientas",
+  "items": [
+   {
+    "t": "Acceso a servicios y certificado de discapacidad",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/GUIA_Acceso_a_servicios_y_certificado_de_discapacidad.md",
+    "pdf": null
+   },
+   {
+    "t": "Acta de acuerdos familia escuela",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/FORMATO_Acta_de_acuerdos_familia_escuela.md",
+    "pdf": null
+   },
+   {
+    "t": "Altas capacidades",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Altas_capacidades.md",
+    "pdf": null
+   },
+   {
+    "t": "Aula inclusiva para docentes",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/CHECKLIST_Aula_inclusiva_para_docentes.md",
+    "pdf": null
+   },
+   {
+    "t": "Autismo TEA",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Autismo_TEA.md",
+    "pdf": null
+   },
+   {
+    "t": "Caracterizacion inicial del estudiante",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/FORMATO_Caracterizacion_inicial_del_estudiante.md",
+    "pdf": null
+   },
+   {
+    "t": "Discalculia",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discalculia.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad auditiva",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discapacidad_auditiva.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad intelectual",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discapacidad_intelectual.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad motora",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discapacidad_motora.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad psicosocial",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discapacidad_psicosocial.md",
+    "pdf": null
+   },
+   {
+    "t": "Discapacidad visual",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Discapacidad_visual.md",
+    "pdf": null
+   },
+   {
+    "t": "Dislexia y dificultades de lectura",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Dislexia_y_dificultades_de_lectura.md",
+    "pdf": null
+   },
+   {
+    "t": "Estudiantes migrantes y diversidad cultural",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Estudiantes_migrantes_y_diversidad_cultural.md",
+    "pdf": null
+   },
+   {
+    "t": "Rol de cada profesional en inclusion",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/GUIA_Rol_de_cada_profesional_en_inclusion.md",
+    "pdf": null
+   },
+   {
+    "t": "Seguimiento de ajustes razonables",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/FORMATO_Seguimiento_de_ajustes_razonables.md",
+    "pdf": null
+   },
+   {
+    "t": "TDAH",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_TDAH.md",
+    "pdf": null
+   },
+   {
+    "t": "Trastornos del lenguaje",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Kits_por_condicion/KIT_Trastornos_del_lenguaje.md",
+    "pdf": null
+   },
+   {
+    "t": "Visita domiciliaria trabajo social",
+    "p": "piar/08_BANCO_DE_HERRAMIENTAS/Formatos_y_guias/FORMATO_Visita_domiciliaria_trabajo_social.md",
+    "pdf": null
+   }
+  ]
+ }
+]
