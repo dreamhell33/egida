@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 1,
-  "versionName": "1.0",
-  "fecha": "2026-12-12",
-  "apk": "https://github.com/dreamhell33/egida/releases/latest/download/Egida-1.0.apk",
-  "nota": "Égida para profesores: incluye Guía del profesor por materia, banco de Actividades didácticas y juegos (retos, motivación, pensamiento crítico, convivencia) y Actividades lúdicas, todo sin materiales ni conexión.",
+  "version": 2,
+  "versionName": "1.1",
+  "fecha": "2026-12-17",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.1/Egida-1.1.apk",
+  "nota": "Ahora abres tus documentos y planillas con el lector que tengas instalado (Word, PDF, Excel) y, si no tienes uno, Égida te deja enviarlos a una app que sí los abra. Nueva sección «Más de DREAMHELL» en Acerca de.",
   "minAndroid": "8.0"
 }
