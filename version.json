@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 2,
-  "versionName": "1.1",
+  "version": 3,
+  "versionName": "1.2",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.1/Egida-1.1.apk",
-  "nota": "Ahora abres tus documentos y planillas con el lector que tengas instalado (Word, PDF, Excel) y, si no tienes uno, Égida te deja enviarlos a una app que sí los abra. Nueva sección «Más de DREAMHELL» en Acerca de.",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.2/Egida-1.2.apk",
+  "nota": "Nueva sección «Más de DREAMHELL» en Acerca de: conoce las otras apps y servicios de DREAMHELL. Mantiene todo lo de 1.1 (abres tus documentos y planillas con el lector que tengas instalado).",
   "minAndroid": "8.0"
 }
