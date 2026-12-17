@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 3,
-  "versionName": "1.2",
+  "version": 5,
+  "versionName": "1.4",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.2/Egida-1.2.apk",
-  "nota": "Nueva sección «Más de DREAMHELL» en Acerca de: conoce las otras apps y servicios de DREAMHELL. Mantiene todo lo de 1.1 (abres tus documentos y planillas con el lector que tengas instalado).",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.4/Egida-1.4.apk",
+  "nota": "Nivel institucional: nueva pantalla «Proyecto Égida» (propósito, beneficiarios, marco legal y fuentes), accesibilidad (tamaño de letra y alto contraste) y campo DBA/estándar del MEN en los planeadores, que ahora sale en el PDF. Incluye «Valor institucional», «Fuentes y marco legal» y «Más de DREAMHELL».",
   "minAndroid": "8.0"
 }

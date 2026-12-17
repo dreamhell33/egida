@@ -7,6 +7,12 @@ html[data-tema="noche"]{
   --bg:#141020; --card:#1e1830; --ink:#f4f1fb; --mut:#ada3c6; --line:#2d2544;
   --brand:#8f74e8; --brand2:#a98bff; --accent:#2a2142; --sh:0 2px 12px rgba(0,0,0,.35);
 }
+html[data-contraste="alto"]{
+  --bg:#000000; --card:#0b0b0b; --ink:#ffffff; --mut:#dcdcdc; --line:#5c5c5c;
+  --brand:#b9a3ff; --brand2:#cbb6ff; --accent:#171717; --sh:0 2px 12px rgba(0,0,0,.6);
+}
+html[data-contraste="alto"] .muted{color:#dcdcdc}
+html[data-contraste="alto"] #bg{display:none !important}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.5}
 #app{max-width:680px;margin:0 auto;padding:0 0 86px}

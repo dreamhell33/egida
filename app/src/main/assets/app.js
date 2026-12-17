@@ -61,7 +61,10 @@ function md(src){
 /* ---------- Tema ---------- */
 function applyTheme(){
   document.documentElement.dataset.tema = 'noche';
-  try{ NB.bar && NB.bar('#141020', false); }catch(e){}
+  var fs=S.fontScale||1;
+  try{ document.documentElement.style.fontSize=(17*fs)+'px'; if(document.body) document.body.style.fontSize=(17*fs)+'px'; }catch(e){}
+  document.documentElement.dataset.contraste = S.altoContraste ? 'alto' : '';
+  try{ NB.bar && NB.bar(S.altoContraste?'#000000':'#141020', false); }catch(e){}
 }
 var FONDOS=[['tablero','Pizarra'],['libros','Libros'],['biblioteca','Biblioteca'],['utiles','Útiles'],['lapices','Papelería'],['escuela','Cuaderno'],['escritorio','Escritorio'],['globo','Globo'],['mapa','Mapa']];
 var FONDOS_COL=[
@@ -129,10 +132,36 @@ function vConfig(){
     ['🔄','Actualizaciones','go(\'actualizar\')'],
     ['💾','Copia de seguridad','go(\'backup\')'],
     ['🎓','Guía de la app','go(\'tour\')'],
+    ['🧩','Accesibilidad','go(\'acces\')'],
+    ['🏛️','Proyecto Égida','go(\'proyEgida\')'],
     ['ℹ️','Acerca de','go(\'acerca\')']
   ]);
   return shell('Configuración','Ajustes y apariencia', body, true);
 }
+function vAccesibilidad(){
+  var fs=S.fontScale||1;
+  var opts=[['Pequeña',0.9],['Normal',1],['Grande',1.15],['Muy grande',1.3]];
+  var body='<div class="card"><h3 style="margin:0 0 8px">🔠 Tamaño de letra</h3>';
+  opts.forEach(function(o){ body+='<button class="btn '+(fs===o[1]?'':'line')+'" onclick="setFontScale('+o[1]+')">'+o[0]+(fs===o[1]?' ✓':'')+'</button>'; });
+  body+='</div>';
+  body+='<div class="card"><h3 style="margin:0 0 8px">🌓 Alto contraste</h3><p class="muted" style="margin:0 0 8px">Fondo negro y texto más marcado, para leer mejor con luz fuerte o baja visión.</p><button class="btn '+(S.altoContraste?'':'line')+'" onclick="toggleContraste()">'+(S.altoContraste?'Desactivar alto contraste':'Activar alto contraste')+'</button></div>';
+  return shell('Accesibilidad','Lectura cómoda para todos', body, true);
+}
+function setFontScale(v){ S.fontScale=v; save(); applyTheme(); render(); }
+function toggleContraste(){ S.altoContraste=!S.altoContraste; save(); applyTheme(); render(); }
+function vProyectoEgida(){
+  var body='';
+  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:72px;height:72px;border-radius:18px"><b style="font-size:19px;display:block;margin-top:6px">Proyecto Égida</b><div class="muted">El amparo del maestro · herramienta educativa 100% sin conexión</div></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">🎯 Propósito</h3><p class="muted" style="margin:0">Dotar a cada docente de una herramienta digital que ordene su labor diaria —planeación, evaluación, evidencias e inclusión— y que funcione sin internet, para llegar también a las sedes con menos conectividad.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">👥 Beneficiarios</h3><p class="muted" style="margin:0 0 4px"><b>Docentes:</b> ahorran tiempo y centralizan su trabajo.</p><p class="muted" style="margin:0 0 4px"><b>Instituciones:</b> estandarizan buenas prácticas y evidencias.</p><p class="muted" style="margin:0"><b>Secretaría de Educación:</b> cobertura en el territorio sin depender de la conexión.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">🧰 Qué ofrece</h3><p class="muted" style="margin:0">Planeadores por materia y grado, biblioteca y documentos del MEN, Asistente PIAR (inclusión/DUA), evidencias, observador del estudiante, notas y asistencia, calendario y efemérides, y comunicación con acudientes.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">⚖️ Marco legal</h3><p class="muted" style="margin:0">Ley 115 de 1994; Decreto 1421 de 2017 (PIAR); Leyes 1618 de 2013 y 1346 de 2009; Ley 1098 de 2006; Ley 1620 de 2013; Ley 1581 de 2012 (datos); y Cátedra de la Paz (Ley 1874 de 2017, Decreto 1038 de 2015).</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">📚 En qué se apoya</h3><p class="muted" style="margin:0">Lineamientos del Ministerio de Educación Nacional (MEN) y pruebas Saber 11 (ICFES); Diseño Universal para el Aprendizaje (DUA – CAST); y principios de la ciencia cognitiva del aprendizaje.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">🔒 Privacidad</h3><p class="muted" style="margin:0">Los datos viven solo en el dispositivo del docente. No se suben sin su permiso; las copias de seguridad las controla él.</p></div>';
+  body+='<button class="btn line" onclick="imprimirProyecto()">🖨️ Imprimir / Guardar PDF</button>';
+  return shell('Proyecto Égida','Para presentación institucional', body, true);
+}
+function imprimirProyecto(){ try{ if(NB.printView){ NB.printView(); return; } }catch(e){} try{ window.print&&window.print(); }catch(e){} }
 function vBackup(){
   var body='<div class="note">💾 Guarda una copia de seguridad <b>cifrada</b> de toda tu información (clases, notas, planeadores, horario, evidencias…). Al crearla, el teléfono te deja guardarla en <b>Google Drive</b> u otra carpeta. La proteges con una contraseña que solo tú conoces.</div>';
   body+='<div class="card"><label>Contraseña de la copia (mín. 6)</label><input id="bk_pw" type="password" placeholder="••••••"><button class="btn" onclick="bkExport()">💾 Crear copia y guardar</button><small class="muted">Al guardar, elige <b>Google Drive</b> para tenerla a salvo.</small></div>';
@@ -357,11 +386,13 @@ function vMas(){
 }
 function vAcercaDe(){
   var body='';
-  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.2</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
+  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.4</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
   body+='<button class="btn line" onclick="go(\'bienvenida\')">✏️ Editar mis datos</button>';
   body+='<div class="card"><h3 style="margin:0 0 6px">📱 ¿Qué es?</h3><p class="muted" style="margin:0">Reúne en un solo lugar lo que un profesor usa cada día: horario, planeadores, evidencias, mensajes a acudientes, documentos del MEN y un <b>Asistente PIAR</b> para la inclusión. Funciona sin conexión; solo necesita internet para actualizarse.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">💜 ¿Por qué nace?</h3><p class="muted" style="margin:0">Égida nace del respeto por la labor docente. Enseñar bien exige tiempo, y gran parte de ese tiempo se va en organizar, documentar y buscar recursos. Égida reúne todo eso en una herramienta clara y ordenada, pensada desde la realidad del aula colombiana, para que el profesor dedique su energía a lo que de verdad transforma: acompañar a sus estudiantes.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">🔒 Privacidad</h3><p class="muted" style="margin:0">Tus datos y los de tus estudiantes <b>viven solo en tu teléfono</b>. Nada se sube sin tu permiso; las copias de seguridad las haces tú.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">🏛️ Valor institucional</h3><p class="muted" style="margin:0 0 8px">Égida fortalece la gestión pedagógica en el aula y en el territorio.</p><p class="muted" style="margin:0 0 6px"><b>Para el docente:</b> centraliza planeación, evaluación y evidencias, y entrega apoyos listos para la atención a la diversidad (Asistente PIAR).</p><p class="muted" style="margin:0"><b>Para la institución y la Secretaría de Educación:</b> estandariza buenas prácticas, respalda la política de educación inclusiva (Decreto 1421 de 2017) y la protección de datos (Ley 1581 de 2012), y llega a sedes con conectividad limitada porque opera 100% sin internet.</p></div>';
+  body+='<div class="card"><h3 style="margin:0 0 6px">📚 Fuentes y marco legal</h3><p class="muted" style="margin:0 0 8px">El contenido se apoya en la normativa colombiana y en referentes pedagógicos reconocidos:</p><p class="muted" style="margin:0 0 6px"><b>Normativa:</b> Ley 115 de 1994 (Ley General de Educación); Decreto 1421 de 2017 (PIAR); Ley 1618 de 2013 y Ley 1346 de 2009 (derechos de las personas con discapacidad); Ley 1098 de 2006 (infancia y adolescencia); Ley 1620 de 2013 (convivencia escolar); Ley 1581 de 2012 (protección de datos); Ley 1996 de 2019; Ley 2216 de 2022; Ley 2460 de 2025 (salud mental); Ley 1874 de 2017 y Decreto 1038 de 2015 (Cátedra de la Paz).</p><p class="muted" style="margin:0 0 6px"><b>Referentes pedagógicos:</b> lineamientos del Ministerio de Educación Nacional (MEN) y preparación Saber 11 (ICFES); Diseño Universal para el Aprendizaje (DUA – CAST); y principios de la ciencia cognitiva del aprendizaje (enseñanza multimodal).</p><p class="muted" style="margin:0">Los textos normativos de referencia se incluyen dentro de la sección PIAR de la app.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">🏢 Hecha por DREAMHELL Software</h3><p class="muted" style="margin:0 0 8px">Empresa de software que responde a distintas necesidades: <b>ciberseguridad</b>, <b>mantenimiento de computadores</b>, <b>software para psicólogos</b> y <b>software financiero</b>, entre otras.</p><p class="muted" style="margin:0"><b>Desarrollado por A. N.</b></p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">✨ Más de DREAMHELL</h3>'+
     '<p class="muted" style="margin:0 0 8px">Otras soluciones que hacemos, todas pensadas para funcionar sin complicaciones:</p>'+
@@ -373,7 +404,7 @@ function vAcercaDe(){
     '<p class="muted" style="margin:0 0 6px">💻 <b>Computadores al día</b> — mantenimiento y puesta a punto.</p>'+
     '<p class="muted" style="margin:0 0 10px">🧩 <b>Software a tu medida</b> — lo construimos para lo que necesitas.</p>'+
     '<p class="muted" style="margin:0"><b>WhatsApp:</b> ＠isaak_182</p></div>';
-  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.2</p>';
+  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.4</p>';
   return shell('Acerca de','', body, true);
 }
 function toggleTheme(){ S.tema = S.tema==='noche'?'dia':'noche'; save(); applyTheme(); render(); }
@@ -408,18 +439,20 @@ function vPlanNew(){
   var body='<div class="card"><label>Nombre del planeador</label><input id="p_tit" placeholder="Lengua Castellana 3°">'+
     '<label>Materia</label><input id="p_mat" placeholder="Lengua Castellana">'+
     '<label>Grado (opcional)</label><input id="p_gra" placeholder="3°">'+
+    '<label>DBA o estándar (MEN) — opcional</label><textarea id="p_dba" rows="2" placeholder="Ej.: DBA de Lenguaje 5° — produce textos atendiendo a propósito y destinatario"></textarea>'+
     '<button class="btn" onclick="addPlan()">Crear</button></div>';
   return shell('Nuevo planeador','', body, true);
 }
 function addPlan(){
   var t=(document.getElementById('p_tit').value||'').trim(); if(!t){ alert('Ponle un nombre'); return; }
-  S.planeadores.push({titulo:t,materia:(document.getElementById('p_mat').value||'').trim(),grado:(document.getElementById('p_gra').value||'').trim(),temas:[]});
+  S.planeadores.push({titulo:t,materia:(document.getElementById('p_mat').value||'').trim(),grado:(document.getElementById('p_gra').value||'').trim(),dba:(document.getElementById('p_dba').value||'').trim(),temas:[]});
   save(); goBack();
 }
 function vPlanDet(){
   var i=cur().arg, p=(S.planeadores||[])[i]; if(!p) return resetTo('mas');
   var body='<div class="card"><b>'+esc(p.titulo)+'</b><br><small class="muted">'+esc(p.materia||'')+(p.grado?' · '+esc(p.grado):'')+'</small></div>';
   body+='<button class="btn line" onclick="pdfPlan('+i+')">🖨️ Imprimir / Guardar PDF</button>';
+  body+='<div class="card"><label>📎 DBA / estándar (MEN)</label><textarea id="pl_dba_'+i+'" rows="2" placeholder="DBA o estándar que trabaja este planeador">'+esc(p.dba||'')+'</textarea><button class="btn sec" style="margin-top:6px" onclick="savePlanDba('+i+')">Guardar DBA</button></div>';
   if(p.guia) body+='<button class="btn sec" onclick="openPlanGuia('+i+')">📖 Guía didáctica</button>';
   (p.secciones||[]).forEach(function(s,si){ body+='<button class="btn sec" onclick="openPlanSec('+i+','+si+')">'+esc((s.ic?s.ic+' ':'📄 ')+(s.t||'Sección'))+'</button>'; });
   body+='<h3>Temas</h3>';
@@ -430,6 +463,7 @@ function vPlanDet(){
   body+='<div class="card"><label>Nuevo tema</label><input id="t_new" placeholder="Los sustantivos"><button class="btn" onclick="addTema('+i+')">Agregar tema</button></div>';
   return shell('Planeador','', body, true);
 }
+function savePlanDba(i){ var el=document.getElementById('pl_dba_'+i); if(!el||!S.planeadores[i]) return; S.planeadores[i].dba=(el.value||'').trim(); save(); render(); }
 function addTema(i){ var v=(document.getElementById('t_new').value||'').trim(); if(!v) return; S.planeadores[i].temas.push({t:v,dado:false}); save(); render(); }
 function toggleTema(i,j){ var t=S.planeadores[i].temas[j]; t.dado=!t.dado; save(); render(); }
 
@@ -1354,6 +1388,7 @@ function imprimir(titulo,cuerpo){ if(NB.print){ try{ NB.print(docHTML(titulo,cue
 function pdfPlan(i){ var p=(S.planeadores||[])[i]; if(!p) return;
   var temas=p.temas||[], dados=temas.filter(function(t){return t.dado;}).length;
   var c='<div class="meta">'+esc(p.materia||'')+(p.grado?' · '+esc(p.grado):'')+'</div>';
+  if(p.dba) c+='<p><b>DBA / estándar (MEN):</b> '+esc(p.dba)+'</p>';
   c+='<h2>Temas ('+dados+' de '+temas.length+' dados)</h2>';
   c+= temas.length? ('<ul>'+temas.map(function(t){return '<li>'+(t.dado?'✔ ':'◻ ')+esc(t.t)+'</li>';}).join('')+'</ul>') : '<p>Sin temas registrados.</p>';
   if(p.guia){ c+='<h2>Guía didáctica</h2>'+md(p.guia); }
@@ -1487,7 +1522,7 @@ window.egidaAppUpd=function(json){
 function appUpdCheck(){ try{ if(NB.appUpd) NB.appUpd(); }catch(e){} }
 
 var VIEWS={ inicio:vInicio, bienvenida:vBienvenida, pend:vPendientes, observador:vObservador, obsNew:vObsNew, efem:vEfem, piar:vPiar, piarCat:vPiarCat, piarDoc:vPiarDoc, horario:vHorario, horarioNew:vHorarioNew, mas:vMas, planeadores:vPlaneadores, planNew:vPlanNew, planDet:vPlanDet, evidencias:vEvidencias, evFolder:vEvFolder, acudientes:vAcudientes, acuNew:vAcuNew, acuSend:vAcuSend, acuReg:vAcuReg, biblioteca:vBiblioteca, libGroup:vLibGroup, notas:vNotas, modulos:vModulos, progreso:vProgreso, calendario:vCalendario, calNew:vCalNew, docs:vDocs, clases:vClases, grupoNew:vGrupoNew, grupo:vGrupo, gnotas:vGNotas, gasist:vGAsist, stats:vStats, demo:vDemo, admin:vAdmin, tour:vTour, pres:vPres, fondo:vFondo, backup:vBackup, actualizar:vActualizar,
-  reuniones:vReuniones, reuNew:vReunionNew, reuDet:vReunion, proyectos:vProyectos, proyNew:vProyectoNew, proyDet:vProyecto, modDet:vModDet, licencia:vLicencia, acerca:vAcercaDe, guia:vGuia, guiaProf:vGuiaProf, actividades:vActividades, didacticas:vDidacticas, carpeta:vCarpeta, config:vConfig, accedit:vAccedit };
+  reuniones:vReuniones, reuNew:vReunionNew, reuDet:vReunion, proyectos:vProyectos, proyNew:vProyectoNew, proyDet:vProyecto, modDet:vModDet, licencia:vLicencia, acerca:vAcercaDe, guia:vGuia, guiaProf:vGuiaProf, actividades:vActividades, didacticas:vDidacticas, carpeta:vCarpeta, config:vConfig, accedit:vAccedit, acces:vAccesibilidad, proyEgida:vProyectoEgida };
 function render(){
   var v=cur().v, fn=VIEWS[v]||vInicio;
   document.getElementById('app').innerHTML = fn();
