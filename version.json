@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 9,
-  "versionName": "1.8",
+  "version": 10,
+  "versionName": "1.9",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.8/Egida-1.8.apk",
-  "nota": "Nueva área «Inglés (6° a 11° · Currículo Sugerido)» con el documento oficial del MEN (incluye los DBA de inglés de esos grados). El navegador «DBA del MEN» ya cubre todas las áreas, con PDF oficial descargable por área.",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.9/Egida-1.9.apk",
+  "nota": "Cada materia enlaza todos sus documentos oficiales del MEN: DBA, Estándares Básicos de Competencias, Lineamientos Curriculares, Currículo Sugerido y Orientaciones Pedagógicas. 10 áreas (incluidas Educación Física, Artística y Tecnología), 261 DBA sin internet + 24 documentos oficiales descargables.",
   "minAndroid": "8.0"
 }
