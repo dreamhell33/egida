@@ -414,7 +414,7 @@ function vMas(){
 }
 function vAcercaDe(){
   var body='';
-  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.5</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
+  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.6</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
   body+='<button class="btn line" onclick="go(\'bienvenida\')">✏️ Editar mis datos</button>';
   body+='<div class="card"><h3 style="margin:0 0 6px">📱 ¿Qué es?</h3><p class="muted" style="margin:0">Reúne en un solo lugar lo que un profesor usa cada día: horario, planeadores, evidencias, mensajes a acudientes, documentos del MEN y un <b>Asistente PIAR</b> para la inclusión. Funciona sin conexión; solo necesita internet para actualizarse.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">💜 ¿Por qué nace?</h3><p class="muted" style="margin:0">Égida nace del respeto por la labor docente. Enseñar bien exige tiempo, y gran parte de ese tiempo se va en organizar, documentar y buscar recursos. Égida reúne todo eso en una herramienta clara y ordenada, pensada desde la realidad del aula colombiana, para que el profesor dedique su energía a lo que de verdad transforma: acompañar a sus estudiantes.</p></div>';
@@ -432,7 +432,7 @@ function vAcercaDe(){
     '<p class="muted" style="margin:0 0 6px">💻 <b>Computadores al día</b> — mantenimiento y puesta a punto.</p>'+
     '<p class="muted" style="margin:0 0 10px">🧩 <b>Software a tu medida</b> — lo construimos para lo que necesitas.</p>'+
     '<p class="muted" style="margin:0"><b>WhatsApp:</b> ＠isaak_182</p></div>';
-  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.5</p>';
+  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.6</p>';
   return shell('Acerca de','', body, true);
 }
 function toggleTheme(){ S.tema = S.tema==='noche'?'dia':'noche'; save(); applyTheme(); render(); }
