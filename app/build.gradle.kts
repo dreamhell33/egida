@@ -17,8 +17,8 @@ android {
         minSdk = 26
         // 34: evita el borde a borde forzado de Android 15 sobre el WebView.
         targetSdk = 34
-        versionCode = 8
-        versionName = "1.7"
+        versionCode = 9
+        versionName = "1.8"
         // El lector OCR trae librerías nativas: solo teléfonos reales (ARM) y el emulador (x86_64).
         // -Pabis=arm64-v8a genera un APK liviano solo para teléfonos de 64 bits (para enviar por chat).
         ndk { abiFilters += ((project.findProperty("abis") as String?)?.split(",") ?: listOf("arm64-v8a", "armeabi-v7a", "x86_64")) }

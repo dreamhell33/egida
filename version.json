@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 8,
-  "versionName": "1.7",
+  "version": 9,
+  "versionName": "1.8",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.7/Egida-1.7.apk",
-  "nota": "Descarga del PDF oficial del MEN en cada área del navegador «DBA del MEN», y nuevas áreas con documento oficial completo: Ciencias Sociales, Inglés (Transición y Primaria) y Transición. Matemáticas, Lenguaje y Ciencias Naturales siguen consultables sin internet.",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.8/Egida-1.8.apk",
+  "nota": "Nueva área «Inglés (6° a 11° · Currículo Sugerido)» con el documento oficial del MEN (incluye los DBA de inglés de esos grados). El navegador «DBA del MEN» ya cubre todas las áreas, con PDF oficial descargable por área.",
   "minAndroid": "8.0"
 }
