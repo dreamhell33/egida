@@ -1,9 +1,9 @@
 {
   "app": "Egida",
-  "version": 7,
-  "versionName": "1.6",
+  "version": 8,
+  "versionName": "1.7",
   "fecha": "2026-12-17",
-  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.6/Egida-1.6.apk",
-  "nota": "DBA de Ciencias Naturales (oficiales V.2 del MEN, grados 1° a 11°) añadidos al navegador «DBA del MEN». Ahora 261 DBA en 3 áreas: Matemáticas, Lenguaje y Ciencias Naturales.",
+  "apk": "https://github.com/dreamhell33/egida/releases/download/v1.7/Egida-1.7.apk",
+  "nota": "Descarga del PDF oficial del MEN en cada área del navegador «DBA del MEN», y nuevas áreas con documento oficial completo: Ciencias Sociales, Inglés (Transición y Primaria) y Transición. Matemáticas, Lenguaje y Ciencias Naturales siguen consultables sin internet.",
   "minAndroid": "8.0"
 }

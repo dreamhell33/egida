@@ -168,7 +168,7 @@ function vDBA(){
   var d=loadDBA(); var sel=window._dbaSel||(window._dbaSel={area:null,grado:null});
   var body='<div class="note">📘 <b>Derechos Básicos de Aprendizaje (DBA)</b> del Ministerio de Educación Nacional. Consúltalos por área y grado y cópialos a tu planeador.</div>';
   if(sel.area===null){
-    body+=d.areas.map(function(a,i){ var n=Object.keys(a.grados).reduce(function(s,g){return s+a.grados[g].length;},0); return '<div class="card tap" onclick="dbaArea('+i+')"><div class="row"><div class="ico">📐</div><div class="gro"><b>'+esc(a.area)+'</b><small>'+n+' DBA · grados 1° a 11°</small></div><span class="chev">›</span></div></div>'; }).join('');
+    body+=d.areas.map(function(a,i){ var has=a.grados&&Object.keys(a.grados).length; var n=has?Object.keys(a.grados).reduce(function(s,g){return s+a.grados[g].length;},0):0; var sub=has?(n+' DBA · consultar y copiar'):'Descargar PDF oficial del MEN'; var act=has?('dbaArea('+i+')'):('dbaPdf('+i+')'); return '<div class="card tap" onclick="'+act+'"><div class="row"><div class="ico">'+(has?'📐':'📄')+'</div><div class="gro"><b>'+esc(a.area)+'</b><small>'+sub+'</small></div><span class="chev">›</span></div></div>'; }).join('');
     if(!d.areas.length) body+='<p class="muted">No se pudo cargar el contenido de DBA.</p>';
     body+='<p class="muted" style="font-size:.8rem">'+esc(d.fuente||'')+'</p>';
     return shell('DBA del MEN','Alineación curricular', body, true);
@@ -178,6 +178,7 @@ function vDBA(){
     body+='<button class="btn line" onclick="dbaArea(null)">‹ Áreas</button>';
     var gs=Object.keys(a.grados).map(Number).sort(function(x,y){return x-y;});
     body+='<div class="card"><b>'+esc(a.area)+'</b><br><small class="muted">Elige el grado</small></div>';
+    if(a.pdf) body+='<button class="btn sec" onclick="dbaPdf('+sel.area+')">📄 Descargar PDF oficial del MEN</button>';
     body+='<div>'+gs.map(function(g){ return '<button class="btn sec" style="width:auto;display:inline-block;margin:4px 6px 0 0" onclick="dbaGrado('+g+')">'+g+'°</button>'; }).join('')+'</div>';
     return shell('DBA del MEN', a.area, body, true);
   }
@@ -190,6 +191,7 @@ function vDBA(){
 function dbaArea(i){ window._dbaSel={area:i,grado:null}; render(); }
 function dbaGrado(g){ if(!window._dbaSel) window._dbaSel={area:null,grado:null}; window._dbaSel.grado=g; render(); }
 function dbaCopy(ai,g,n){ var a=loadDBA().areas[ai]; if(!a) return; var it=(a.grados[g]||[]).find(function(x){return x.n===n;}); if(!it) return; var txt='DBA '+n+' · '+a.area+' '+g+'°: '+it.txt; try{ if(NB.copy){ NB.copy(txt); alert('DBA copiado. Pégalo en el planeador.'); return; } }catch(e){} try{ if(NB.share){ NB.share(txt); return; } }catch(e){} alert(txt); }
+function dbaPdf(i){ var a=loadDBA().areas[i]; if(!a||!a.pdf) return; try{ if(NB.open){ NB.open(a.pdf); return; } }catch(e){} try{ if(NB.openExt){ NB.openExt(a.pdf); return; } }catch(e){} try{ window.open(a.pdf,'_blank'); }catch(e){} }
 function vBackup(){
   var body='<div class="note">💾 Guarda una copia de seguridad <b>cifrada</b> de toda tu información (clases, notas, planeadores, horario, evidencias…). Al crearla, el teléfono te deja guardarla en <b>Google Drive</b> u otra carpeta. La proteges con una contraseña que solo tú conoces.</div>';
   body+='<div class="card"><label>Contraseña de la copia (mín. 6)</label><input id="bk_pw" type="password" placeholder="••••••"><button class="btn" onclick="bkExport()">💾 Crear copia y guardar</button><small class="muted">Al guardar, elige <b>Google Drive</b> para tenerla a salvo.</small></div>';
@@ -414,7 +416,7 @@ function vMas(){
 }
 function vAcercaDe(){
   var body='';
-  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.6</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
+  body+='<div class="card center"><img src="logo.png" alt="Égida" style="width:84px;height:84px;border-radius:20px"><b style="font-size:20px;display:block;margin-top:8px">Égida</b><div class="muted">El amparo del maestro · Versión 1.7</div><small class="muted">Trabaja sin conexión · se actualiza con internet</small></div>';
   body+='<button class="btn line" onclick="go(\'bienvenida\')">✏️ Editar mis datos</button>';
   body+='<div class="card"><h3 style="margin:0 0 6px">📱 ¿Qué es?</h3><p class="muted" style="margin:0">Reúne en un solo lugar lo que un profesor usa cada día: horario, planeadores, evidencias, mensajes a acudientes, documentos del MEN y un <b>Asistente PIAR</b> para la inclusión. Funciona sin conexión; solo necesita internet para actualizarse.</p></div>';
   body+='<div class="card"><h3 style="margin:0 0 6px">💜 ¿Por qué nace?</h3><p class="muted" style="margin:0">Égida nace del respeto por la labor docente. Enseñar bien exige tiempo, y gran parte de ese tiempo se va en organizar, documentar y buscar recursos. Égida reúne todo eso en una herramienta clara y ordenada, pensada desde la realidad del aula colombiana, para que el profesor dedique su energía a lo que de verdad transforma: acompañar a sus estudiantes.</p></div>';
@@ -432,7 +434,7 @@ function vAcercaDe(){
     '<p class="muted" style="margin:0 0 6px">💻 <b>Computadores al día</b> — mantenimiento y puesta a punto.</p>'+
     '<p class="muted" style="margin:0 0 10px">🧩 <b>Software a tu medida</b> — lo construimos para lo que necesitas.</p>'+
     '<p class="muted" style="margin:0"><b>WhatsApp:</b> ＠isaak_182</p></div>';
-  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.6</p>';
+  body+='<p class="muted" style="text-align:center">© DREAMHELL Software · Égida 1.7</p>';
   return shell('Acerca de','', body, true);
 }
 function toggleTheme(){ S.tema = S.tema==='noche'?'dia':'noche'; save(); applyTheme(); render(); }
